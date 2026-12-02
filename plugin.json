@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "community.lang.ar-sa",
+  "version": "1.0.0",
+  "name": {
+    "zh-CN": "阿拉伯语语言包",
+    "en-US": "Arabic Language Pack",
+    "extra": {
+      "ar-SA": "حزمة اللغة العربية"
+    }
+  },
+  "description": {
+    "zh-CN": "为 Reims-Go 提供完整的阿拉伯语界面、系统托盘与命令行本地化",
+    "en-US": "Provides full Arabic UI, system tray, Windows install guide, and CLI localization for Reims-Go",
+    "extra": {
+      "ar-SA": "يوفر واجهة عربية كاملة لـ Reims-Go، بما يشمل شريط النظام ودليل التثبيت وأوامر الطرفية."
+    }
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "pluginApi": "^1.0.0"
+  },
+  "entry": {},
+  "contributes": {
+    "locales": [
+      {
+        "locale": "ar-SA",
+        "label": "العربية",
+        "fallback": "en-US",
+        "files": {
+          "core": "locales/core.json",
+          "macosGlossary": "locales/macos-glossary.json",
+          "native": "locales/native.json",
+          "plugins": "locales/plugins.json",
+          "settings": "locales/settings.json",
+          "vm": "locales/vm.json",
+          "wizard": "locales/wizard.json"
+        },
+        "pluginOverrides": {
+          "builtin.core": {
+            "manifest": {
+              "name": "المحرك الأساسي لـ Reims-Go",
+              "description": "محرك الآلة الافتراضية لـ macOS، وإعداداتها الافتراضية، وتجهيز التشغيل وحلول التوافق مع Windows.",
+              "fields": {
+                "setting.whpx_fallback.title": "الرجوع التلقائي عند تعذر المحاكاة الافتراضية المتداخلة في WHPX",
+                "setting.win10_cold_reboot.title": "وضع التوافق لإعادة التشغيل البارد في Windows 10"
+              }
+            }
+          },
+          "builtin.bridge.clipboard": {
+            "manifest": {
+              "name": "مشاركة الحافظة",
+              "description": "مزامنة النصوص والصور بين Windows وmacOS."
+            }
+          },
+          "builtin.install-guide": {
+            "manifest": {
+              "name": "دليل تثبيت macOS",
+              "description": "عرض إرشادات الاسترداد والإعداد في نافذة عائمة بجانب الآلة الافتراضية."
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publisher": "Nawaf"
+}
