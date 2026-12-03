@@ -4,9 +4,9 @@
   "kind": "locale",
   "trust": "community",
   "channel": "stable",
-  "version": "1.1.2",
-  "asset": "community.lang.ar-sa-1.1.2.zip",
-  "sha256": "3a068974f0d5d39524187ba8458a8b87a0ee4620e3486c5b4a06502035743ae9",
+  "version": "1.1.3",
+  "asset": "community.lang.ar-sa-1.1.3.zip",
+  "sha256": "8222ea4a4f14b335ccc7c4b72056b89ca3364f5911e412aaa55ffd78c47bb0e7",
   "tags": [
     "locale",
     "i18n",
@@ -15,7 +15,7 @@
     "العربية"
   ],
   "changelog": {
-    "en-US": "Arabic localization update with revised terminology and built-in plugin settings; complete translation.",
-    "zh-CN": "阿拉伯语本地化更新，修订术语并翻译内置插件设置；完整翻译。"
+    "en-US": "Arabic localization update: refined terminology, Windows guide and system tray text, and current marketplace plugin overrides.",
+    "zh-CN": "阿拉伯语本地化更新：修订术语、Windows 指南和系统托盘文本，并新增当前市场插件翻译。"
   }
 }
