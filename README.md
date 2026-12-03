@@ -10,7 +10,7 @@
 - **النوع والمستوى:** حزمة لغة تصريحية (`L1` — ملفات JSON فقط دون أي ملفات تنفيذية)
 - **التغطية:** `1629 / 1629` مفتاحًا (`100%`) + ترجمة جميع الإضافات المضمّنة وإعداداتها الداخلية
 - **الرخصة:** Apache-2.0
-- **الناشر:** Nawaf
+- **الناشر:** Eng-Novel
 
 ## التثبيت
 
@@ -27,7 +27,7 @@
 
 ## التحقق من سلامة الحزمة
 - **SHA-256 (`community.lang.ar-sa-1.1.2.zip`):**
-  `04710297430e10e6257c38f948815e130fc1332853cce579065afc6562b5937d`
+  `3a068974f0d5d39524187ba8458a8b87a0ee4620e3486c5b4a06502035743ae9`
 - **الحجم:** `50,125` بايت
 
 ## سجل التغييرات (Changelog)
@@ -60,7 +60,7 @@ Complete community Arabic (`ar-SA`) localization pack for **Reims-Go**, covering
 - **Tier:** Declarative `L1` locale pack (JSON only, no executables)
 - **Coverage:** `1629 / 1629` keys (`100%`) + all built-in plugins & internal settings fields localized
 - **License:** Apache-2.0
-- **Publisher:** Nawaf
+- **Publisher:** Eng-Novel
 
 ## Installation
 
@@ -77,7 +77,7 @@ Complete community Arabic (`ar-SA`) localization pack for **Reims-Go**, covering
 
 ## Release Verification
 - **SHA-256 (`community.lang.ar-sa-1.1.2.zip`):**
-  `04710297430e10e6257c38f948815e130fc1332853cce579065afc6562b5937d`
+  `3a068974f0d5d39524187ba8458a8b87a0ee4620e3486c5b4a06502035743ae9`
 - **Size:** `50,125` bytes
 
 ## Changelog
